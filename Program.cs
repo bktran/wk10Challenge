@@ -20,8 +20,8 @@
             int m = 3;
             int[] nums2 = new int[] { 2, 5, 6 };
             int n = 3;
-            int[] result = MergeArray(nums1, nums2, m, n);
-            foreach (int i in result)
+            MergeArray(nums1, nums2, m, n);
+            foreach (int i in nums1)
             {
                 Console.Write(i + " ");
 
